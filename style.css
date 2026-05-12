@@ -1,0 +1,405 @@
+/* ============================================
+   Reels Publisher - Global Styles
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-white: #ffffff;
+    --color-dark: #1a1a1a;
+    --color-gray: #666666;
+    --color-light-gray: #f5f5f5;
+    --color-border: #e0e0e0;
+    --color-link: #0a66c2;
+    --color-link-hover: #054399;
+    --spacing-xs: 8px;
+    --spacing-sm: 12px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    --font-size-body: 16px;
+    --font-size-small: 14px;
+    --line-height: 1.6;
+    --transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height);
+    color: var(--color-dark);
+    background-color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ============================================
+   Layout
+   ============================================ */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+}
+
+header {
+    padding: var(--spacing-xxl) var(--spacing-md);
+    text-align: center;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--spacing-xxl);
+}
+
+main {
+    flex: 1;
+    padding: 0;
+}
+
+footer {
+    padding: var(--spacing-xxl) var(--spacing-md);
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+    margin-top: var(--spacing-xxl);
+    color: var(--color-gray);
+    font-size: var(--font-size-small);
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: var(--spacing-xxl) 0 var(--spacing-lg) 0;
+    letter-spacing: -0.3px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: var(--spacing-lg) 0 var(--spacing-md) 0;
+}
+
+h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: var(--spacing-md) 0 var(--spacing-sm) 0;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--color-gray);
+    font-weight: 400;
+}
+
+p {
+    margin-bottom: var(--spacing-md);
+}
+
+/* ============================================
+   Content
+   ============================================ */
+
+.content {
+    padding: 0 var(--spacing-md);
+}
+
+article {
+    line-height: 1.8;
+}
+
+article h2:first-child {
+    margin-top: 0;
+}
+
+/* ============================================
+   Lists
+   ============================================ */
+
+ul, ol {
+    margin-left: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
+}
+
+li {
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.8;
+}
+
+.links-list {
+    list-style: none;
+    margin-left: 0;
+    margin-top: var(--spacing-lg);
+}
+
+.links-list li {
+    margin-bottom: var(--spacing-md);
+}
+
+/* ============================================
+   Links & Buttons
+   ============================================ */
+
+a {
+    color: var(--color-link);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--color-link-hover);
+    text-decoration: underline;
+}
+
+a:active {
+    color: var(--color-link-hover);
+}
+
+.link-button {
+    display: inline-block;
+    padding: var(--spacing-md) var(--spacing-lg);
+    background-color: var(--color-link);
+    color: var(--color-white);
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.link-button:hover {
+    background-color: var(--color-link-hover);
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(10, 102, 194, 0.2);
+}
+
+.link-button:active {
+    transform: translateY(1px);
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+
+.links-section {
+    margin-top: var(--spacing-xxl);
+    padding: var(--spacing-lg);
+    background-color: var(--color-light-gray);
+    border-radius: 8px;
+}
+
+.links-section h3 {
+    margin-top: 0;
+}
+
+.breadcrumb {
+    font-size: var(--font-size-small);
+    color: var(--color-gray);
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.breadcrumb a {
+    color: var(--color-link);
+}
+
+/* ============================================
+   Process Steps
+   ============================================ */
+
+.process-steps {
+    margin: var(--spacing-xxl) 0;
+}
+
+.step {
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    border-left: 4px solid var(--color-link);
+    background-color: var(--color-light-gray);
+    border-radius: 4px;
+}
+
+.step h4 {
+    margin-top: 0;
+    color: var(--color-link);
+}
+
+.step p {
+    margin-bottom: var(--spacing-sm);
+}
+
+.step ul {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   Code Blocks
+   ============================================ */
+
+code {
+    background-color: var(--color-light-gray);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 4px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 0.9em;
+    color: #d63384;
+}
+
+pre {
+    background-color: var(--color-light-gray);
+    padding: var(--spacing-lg);
+    border-radius: 6px;
+    overflow-x: auto;
+    margin-bottom: var(--spacing-lg);
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+    color: var(--color-dark);
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+.last-updated {
+    margin-top: var(--spacing-xxl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-gray);
+    font-size: var(--font-size-small);
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+    .container {
+        padding: var(--spacing-sm);
+    }
+
+    header {
+        padding: var(--spacing-lg) var(--spacing-sm);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        margin: var(--spacing-lg) 0 var(--spacing-md) 0;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    .content {
+        padding: 0;
+    }
+
+    footer {
+        padding: var(--spacing-lg) var(--spacing-sm);
+        margin-top: var(--spacing-lg);
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: var(--spacing-xs);
+    }
+
+    header {
+        padding: var(--spacing-lg) var(--spacing-xs);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+        margin: var(--spacing-lg) 0 var(--spacing-md) 0;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .link-button {
+        display: block;
+        text-align: center;
+        width: 100%;
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+
+    .breadcrumb {
+        flex-wrap: wrap;
+    }
+
+    .step {
+        padding: var(--spacing-md);
+    }
+
+    ul, ol {
+        margin-left: var(--spacing-md);
+    }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+    .link-button {
+        border: 1px solid var(--color-link);
+        color: var(--color-link) !important;
+        background-color: transparent !important;
+    }
+
+    a {
+        color: var(--color-link);
+    }
+
+    header, footer {
+        border-color: var(--color-dark);
+    }
+}
